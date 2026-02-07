@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+matplotlib
+scikit-learn
+qiskit
+qiskit-aer
+qiskit-machine-learning
+pylatexenc
+plotly
+openpyxl
